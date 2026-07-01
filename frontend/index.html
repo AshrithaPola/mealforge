@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MealForge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>MealForge</h1>
+
+  <section id="recipes-section">
+    <h2>Recipes</h2>
+    <form id="recipe-form">
+      <input type="text" id="recipe-title" placeholder="Title" required />
+      <input type="number" id="recipe-servings" placeholder="Servings" value="1" min="1" required />
+      <textarea id="recipe-ingredients" placeholder="Ingredients, one per line: name, quantity, unit&#10;e.g. flour, 2, cup" required></textarea>
+      <textarea id="recipe-steps" placeholder="Steps, one per line" required></textarea>
+      <input type="text" id="recipe-tags" placeholder="Tags, comma-separated" />
+      <button type="submit">Add recipe</button>
+    </form>
+    <ul id="recipe-list"></ul>
+  </section>
+
+  <section id="planner-section">
+    <h2>Weekly Planner</h2>
+    <label>Week ID: <input type="text" id="week-id" value="2026-W27" /></label>
+    <button id="load-plan">Load week</button>
+    <table id="planner-table">
+      <thead>
+        <tr><th>Day</th><th>Assigned recipe</th><th>Assign</th></tr>
+      </thead>
+      <tbody id="planner-body"></tbody>
+    </table>
+  </section>
+
+  <section id="shopping-list-section">
+    <h2>Shopping List</h2>
+    <button id="refresh-shopping-list">Refresh shopping list</button>
+    <ul id="shopping-list"></ul>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
